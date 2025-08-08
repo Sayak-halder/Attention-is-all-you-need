@@ -1,0 +1,63 @@
+# Standard Python ignores
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment files
+venv/
+.env/
+.venv/
+env/
+
+# Jupyter and IDE files
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.ipynb
+
+# Dataset files (excluding source code)
+data/*.pt
+data/*.pth
+data/*.bin
+data/*.h5
+data/*.npy
+data/processed/
+data/raw/
+
+# Training artifacts
+checkpoints/
+logs/
+runs/
+*.pth
+*.pt
+*.onnx
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Package files
+*.egg-info
+dist/
+build/
+
+# Logs and outputs
+*.log
+*.csv
+*.tsv
+outputs/
+results/
+
+# PyTorch specific
+*.torch
+
+# Byte-compiled / optimized files
+*.pyc
+
+# Testing coverage
+.coverage
+htmlcov/
+
+# Configuration files (exclude local overrides)
+config_local.py
+secrets.ini
